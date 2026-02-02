@@ -17,7 +17,7 @@ A MERN Stack-based web application to report, manage, and rescue injured or stra
 
 ## 📦 Setup Instructions
 ```bash
-git clone https://github.com/Trishamishra08/ResQPet-mern.git
+git clone https://github.com/Sakshilakhotiya/ResQpet.git
 cd ResQPet
 npm install
 npm start
